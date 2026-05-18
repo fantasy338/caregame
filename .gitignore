@@ -1,0 +1,35 @@
+# Build outputs
+Debug.win32/
+Release.win32/
+*.obj
+*.pdb
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.tlog
+*.recipe
+*.idb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.FileListAbsolute.txt
+
+# Cocos2d-x engine (too large, user installs separately)
+cocos2d/
+
+# Other platform projects
+proj.android/
+proj.ios_mac/
+proj.linux/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.rar
